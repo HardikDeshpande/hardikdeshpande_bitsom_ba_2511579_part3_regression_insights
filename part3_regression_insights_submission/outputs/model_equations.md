@@ -1,0 +1,1 @@
+Generated equations and dummy variable reference category.
